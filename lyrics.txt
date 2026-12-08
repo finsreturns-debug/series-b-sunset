@@ -1,0 +1,87 @@
+# Series B Sunset
+
+*Original satirical song — AI bubble. Grunge / alternative-rock energy, 132 BPM, 4/4, E natural minor, ~2 min 30 s when performed.*
+
+## [Intro]
+
+*(clean arpeggio over Em, feedback swell, one bar of drums)*
+
+## [Verse 1]
+
+I signed the deck on a Tuesday night,
+forty slides of a future bright.
+"Ten-x the world" in a borrowed font,
+a GPU hums where my paycheck went.
+The demo loaded, the metrics glowed,
+a little bit of magic in a Docker load.
+The board said "scale", so we scaled the lie
+and rented the sky at a discount price.
+
+## [Chorus]
+
+Burn the runway, watch it glow —
+valuation vertigo.
+Promises on borrowed time,
+compute bills and borrowed rhyme.
+We're the hype we used to hate:
+Series B, then out the gate.
+Sing it while the servers whine —
+everything's disruptive, nothing's fine.
+
+## [Verse 2]
+
+The data's ours until someone sues,
+the model's theirs, we just reuse.
+A hundred million for a wrapper thin,
+a chatbot with a corporate grin.
+Automate the clerk, automate the nurse,
+automate the hand that holds the purse.
+Then the invoice came for the token stream
+and the dream got priced like a fever dream.
+
+## [Chorus]
+
+Burn the runway, watch it glow —
+valuation vertigo.
+Promises on borrowed time,
+compute bills and borrowed rhyme.
+We're the hype we used to hate:
+Series B, then out the gate.
+Sing it while the servers whine —
+everything's disruptive, nothing's fine.
+
+## [Bridge]
+
+*(half-time, palm-muted; then open and loud)*
+
+Maybe it's a bubble, maybe it's a church —
+we're praying to a parameter search.
+The demo's clean, the product's not;
+we shipped the sizzle, sold the plot.
+Count the GPUs, count the debt,
+count the promises we haven't met.
+
+## [Guitar solo]
+
+*(8 bars over the chorus changes; bend on B, resolve to E)*
+
+## [Chorus] — final
+
+Burn the runway, watch it glow —
+valuation vertigo.
+Promises on borrowed time,
+compute bills and borrowed rhyme.
+We're the hype we used to hate:
+Series B, then out the gate.
+Sing it while the servers whine —
+everything's disruptive, nothing's fine.
+
+## [Outro]
+
+Turn the lights off in the cloud,
+leave the slide deck in the crowd.
+One more pivot, one more round —
+silence is the only sound,
+silence is the only sound that's sound.
+
+*(final Em hit, let ring, hard stop)*
